@@ -1899,8 +1899,19 @@ img {
   gap: 12px;
 }
 
-.footer-credit strong {
+.footer-credit a {
   color: #fbbf24;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-credit a:hover {
+  color: #fde68a;
+  text-decoration: underline;
+}
+
+.footer-credit strong {
+  color: inherit;
   letter-spacing: 0.03em;
 }
 
