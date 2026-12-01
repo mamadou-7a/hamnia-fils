@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAMNIA & FILS SARLU — Distribution Agro-Alimentaire au Mali</title>
+  <meta name="description" content="HAMNIA et FILS SARLU, leader de la distribution et commercialisation de produits agro-alimentaires, laitiers et boissons au Mali depuis 1996. Siège à Titibougou, Bamako." />
+  <meta name="keywords" content="Hamnia et Fils, EHN, Hamadoun Niangado, Youssouf Niangado, Grossiste Bamako, Agro-alimentaire Mali, Jus Pap's, Nutrilac, Mulik, Double Seven, Promess, Titibougou" />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo-hamnia.jpg" />
+
+  <!-- System + Optional Google Fonts (non-blocking) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+
+  <!-- Local Leaflet CSS (Instant loading, zero external CDN delay) -->
+  <link rel="stylesheet" href="assets/css/leaflet.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Sleek Minimalist Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#accueil" class="brand">
+        <div class="brand-logo-wrap">
+          <img src="assets/images/logo-hamnia.jpg" alt="Logo Hamnia & Fils" class="brand-logo" onerror="this.src='https://www.maliya.net/grickurd/2026/03/logo-hamna.jpg'" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">HAMNIA &amp; FILS</span>
+          <span class="brand-subtitle">SARLU • Depuis 1996</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#apropos" class="nav-link">Histoire</a>
+        <a href="#produits" class="nav-link">Produits</a>
+        <a href="#galerie" class="nav-link">Galerie</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Basculer le mode Jour / Nuit" title="Basculer Mode Jour / Nuit">
+          <!-- Moon Icon (shown in Day mode to switch to Night) -->
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <!-- Sun Icon (shown in Night mode to switch to Day) -->
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <a href="tel:+22320241260" class="btn btn-primary btn-nav">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+223 20 24 12 60</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="accueil">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-pattern"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="badge-pill">
+          Distribution Agro-Alimentaire au Mali
+        </div>
+        <h1>L’excellence alimentaire au cœur des foyers depuis <span class="text-gradient">1996</span>.</h1>
+        <p class="hero-lead">
+          Importation, distribution en gros et commercialisation de produits de première nécessité à Bamako et partout au Mali. Un engagement durable pour la qualité, la nutrition et la traçabilité.
+        </p>
+        <div class="hero-cta">
+          <a href="#produits" class="btn btn-accent btn-lg">
+            Explorer nos produits
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-glass btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Titibougou, Bamako
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-num" data-target="30" data-suffix="+">30+</span>
+            <span class="stat-label">Années d’expertise</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="5" data-suffix="">5</span>
+            <span class="stat-label">Gammes phares</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="100" data-suffix="%">100%</span>
+            <span class="stat-label">Qualité certifiée</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-showcase">
+          <div class="showcase-main">
+            <img src="assets/images/gallery-1.jpg" alt="HAMNIA & FILS Produits Phares" onerror="this.src='https://www.maliya.net/grickurd/2026/03/655291974_832016083245828_3134005669118934623_n-1200x1200.jpg'" />
+          </div>
+          <div class="showcase-floating card-float-top">
+            <img src="assets/images/logo-hamnia.jpg" alt="Hamnia & Fils" onerror="this.src='https://www.maliya.net/grickurd/2026/03/logo-hamna.jpg'" />
+            <div>
+              <strong>Grossiste Référence</strong>
+              <span>Titibougou • BP 1972 Bamako</span>
+            </div>
+          </div>
+          <div class="showcase-floating card-float-bottom">
+            <div class="float-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <strong>Chaîne d’Approvisionnement Fiable</strong>
+              <span>Partenaires internationaux certifiés</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Brands Marquee / Ribbon -->
+  <section class="brands-bar">
+    <div class="container">
+      <div class="brands-inner">
+        <span class="brands-label">NOS MARQUES DISTRIBUÉES</span>
+        <div class="brands-list">
+          <a href="#produits" class="brand-chip"><span class="chip-dot"></span>Jus Naturels <strong>Pap's</strong></a>
+          <a href="#produits" class="brand-chip"><span class="chip-dot"></span>Céréales <strong>Nutrilac</strong></a>
+          <a href="#produits" class="brand-chip"><span class="chip-dot"></span>Boissons Lactées <strong>Mulik</strong></a>
+          <a href="#produits" class="brand-chip"><span class="chip-dot"></span>Energy Drink <strong>Double Seven</strong></a>
+          <a href="#produits" class="brand-chip"><span class="chip-dot"></span>Lait UHT <strong>Promess</strong></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / History & Values Section -->
+  <section class="section about-section" id="apropos">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal">
+          <div class="about-img-primary">
+            <img src="assets/images/gallery-2.jpg" alt="Produits et Distribution Hamnia et Fils" onerror="this.src='https://www.maliya.net/grickurd/2026/03/647688692_821995877581182_8064180108737625366_n-1200x1200.jpg'" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="assets/images/gallery-5.jpg" alt="Gamme Pap's et boissons" onerror="this.src='https://www.maliya.net/grickurd/2026/03/489028280_1113444904128732_490215412716500379_n-1200x1200.jpg'" />
+          </div>
+          <div class="experience-badge">
+            <span class="exp-year">1996</span>
+            <span class="exp-text">Année de création à Bamako</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="section-tag">NOTRE HISTOIRE &amp; VISION</div>
+          <h2 class="section-title">D’EHN à HAMNIA &amp; FILS SARLU : Trois décennies de confiance</h2>
+          <p class="about-text">
+            La société <strong>HAMNIA et FILS SARLU</strong> est spécialisée dans la distribution et la commercialisation de produits agro-alimentaires et d’épicerie au Mali.
+          </p>
+          <p class="about-text">
+            Créée en <strong>1996</strong> par le père fondateur <strong>M. Hamadoun NIANGADO</strong> sous l’appellation <em>EHN (Établissement HAMADOUN NIANGADO)</em>, elle évolue en <strong>2018</strong> sous le nom de <strong>HAMNIA ET FILS SARLU</strong>, présidée par le fils du Feu Hamadoun NIANGADO, <strong>M. Youssouf NIANGADO</strong>. Notre mission : mettre à la disposition des consommateurs des produits de première nécessité irréprochables.
+          </p>
+          <p class="about-text">
+            Notre société s’approvisionne auprès de producteurs et de fournisseurs fiables à travers le monde, en veillant à la traçabilité et à la qualité des produits importés, tout en respectant les normes éthiques et environnementales.
+          </p>
+
+          <div class="timeline-cards">
+            <div class="timeline-item">
+              <div class="timeline-header">
+                <span class="timeline-year">1996</span>
+                <h4>Fondation de l'EHN</h4>
+              </div>
+              <p>Création de l’Établissement Hamadoun Niangado et lancement du réseau de distribution alimentaire à Bamako.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-header">
+                <span class="timeline-year">2018</span>
+                <h4>HAMNIA &amp; FILS SARLU</h4>
+              </div>
+              <p>Présidence de Youssouf Niangado, expansion des partenariats internationaux et modernisation logistique à Titibougou.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Integrated Pillars / Commitments Bento Row -->
+      <div class="pillars-grid reveal">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>Traçabilité &amp; Qualité</h3>
+            <p>Sélection rigoureuse et contrôle continu de nos importations alimentaires.</p>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div>
+            <h3>Sourcing International</h3>
+            <p>Partenariats durables avec des producteurs mondiaux certifiés et éthiques.</p>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div>
+            <h3>Disponibilité en Gros</h3>
+            <p>Stocks permanents dans nos entrepôts de Titibougou pour servir tout le Mali.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section (Interactive Brand Showroom & Immersive Spotlight) -->
+  <section class="section products-section" id="produits">
+    <div class="showroom-orb showroom-orb-1"></div>
+    <div class="showroom-orb showroom-orb-2"></div>
+
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag tag-dark">SHOWROOM &amp; CATALOGUE</div>
+        <h2 class="section-title text-white">L’Univers de Nos Marques</h2>
+        <p class="section-subtitle text-white-muted">
+          Sélectionnez une marque ci-dessous pour explorer ses caractéristiques ou parcourez nos 5 gammes phares distribuées en gros à travers tout le Mali.
+        </p>
+      </div>
+
+      <!-- Interactive Brand Selector Dock -->
+      <div class="showroom-dock reveal" id="showroomDock">
+        <button type="button" class="dock-btn active" data-brand="paps">
+          <span class="dock-num">01</span>
+          <span class="dock-name">Jus Pap's</span>
+        </button>
+        <button type="button" class="dock-btn" data-brand="nutrilac">
+          <span class="dock-num">02</span>
+          <span class="dock-name">Nutrilac</span>
+        </button>
+        <button type="button" class="dock-btn" data-brand="mulik">
+          <span class="dock-num">03</span>
+          <span class="dock-name">Mulik MilkShake</span>
+        </button>
+        <button type="button" class="dock-btn" data-brand="doubleseven">
+          <span class="dock-num">04</span>
+          <span class="dock-name">Double Seven (77)</span>
+        </button>
+        <button type="button" class="dock-btn" data-brand="promess">
+          <span class="dock-num">05</span>
+          <span class="dock-name">Lait Promess</span>
+        </button>
+      </div>
+
+      <!-- Featured Interactive Brand Spotlight Stage -->
+      <div class="spotlight-stage reveal" id="spotlightStage" data-theme="paps">
+        <div class="spotlight-visual">
+          <div class="spotlight-backdrop"></div>
+          <span class="spotlight-watermark" id="spotWatermark">PAP'S</span>
+          <img id="spotImage" src="assets/images/product-paps.jpg" alt="Jus Naturels Pap's" />
+          <div class="spotlight-floating-tag" id="spotBadge">Gamme Vedette • Plusieurs Saveurs</div>
+        </div>
+
+        <div class="spotlight-details">
+          <div class="spotlight-topline">
+            <span class="spotlight-cat" id="spotCat">BOISSONS &amp; JUS DE FRUITS</span>
+            <span class="spotlight-stock">Stock Permanent à Titibougou</span>
+          </div>
+
+          <h3 class="spotlight-title" id="spotTitle">Jus Naturels Pap's</h3>
+          <p class="spotlight-desc" id="spotDesc">
+            Des jus de fruits rafraîchissants et riches en goût naturel, déclinés en plusieurs saveurs fruitées pour accompagner chaque moment de convivialité en famille partout au Mali.
+          </p>
+
+          <div class="spotlight-highlights" id="spotHighlights">
+            <div class="hl-box">
+              <span class="hl-val">Multi-Saveurs</span>
+              <span class="hl-lbl">Arômes fruités &amp; intenses</span>
+            </div>
+            <div class="hl-box">
+              <span class="hl-val">Qualité Pure</span>
+              <span class="hl-lbl">Traçabilité certifiée</span>
+            </div>
+            <div class="hl-box">
+              <span class="hl-val">Gros &amp; Demi-gros</span>
+              <span class="hl-lbl">Packs &amp; palettes</span>
+            </div>
+          </div>
+
+          <div class="spotlight-actions">
+            <a href="#contact" class="btn btn-accent btn-lg" id="spotOrderBtn">
+              Commander cette gamme
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="tel:+22320241260" class="btn btn-glass btn-lg">
+              Tarifs Grossistes : +223 20 24 12 60
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sleek 5-Brand QuickSelector Strip Below Stage -->
+      <div class="brand-mini-cards reveal">
+        <div class="mini-card active" data-brand="paps">
+          <div class="mini-thumb">
+            <img src="assets/images/product-paps.jpg" alt="Jus Pap's" />
+          </div>
+          <div class="mini-info">
+            <span>Boissons &amp; Jus</span>
+            <h4>Jus Naturels Pap's</h4>
+          </div>
+        </div>
+
+        <div class="mini-card" data-brand="nutrilac">
+          <div class="mini-thumb mini-thumb-contain">
+            <img src="assets/images/product-nutrilac.png" alt="Nutrilac" />
+          </div>
+          <div class="mini-info">
+            <span>Céréales &amp; Nutrition</span>
+            <h4>Nutrilac Blé &amp; Lait</h4>
+          </div>
+        </div>
+
+        <div class="mini-card" data-brand="mulik">
+          <div class="mini-thumb mini-thumb-contain">
+            <img src="assets/images/product-mulik.webp" alt="Mulik MilkShake" />
+          </div>
+          <div class="mini-info">
+            <span>Boissons Lactées</span>
+            <h4>Mulik MilkShake</h4>
+          </div>
+        </div>
+
+        <div class="mini-card" data-brand="doubleseven">
+          <div class="mini-thumb">
+            <img src="assets/images/product-double-seven.jpg" alt="Double Seven" />
+          </div>
+          <div class="mini-info">
+            <span>Energy Drink</span>
+            <h4>Double Seven (77)</h4>
+          </div>
+        </div>
+
+        <div class="mini-card" data-brand="promess">
+          <div class="mini-thumb">
+            <img src="assets/images/product-promess.webp" alt="Promess Lait" />
+          </div>
+          <div class="mini-info">
+            <span>Produits Laitiers</span>
+            <h4>Lait Promess UHT</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section (8 items = 2 full rows of 4, zero empty spaces) -->
+  <section class="section gallery-section" id="galerie">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">GALERIE VISUELLE</div>
+        <h2 class="section-title">Nos Produits en Images</h2>
+        <p class="section-subtitle">
+          Cliquez sur une photo pour l'afficher en plein écran.
+        </p>
+      </div>
+
+      <div class="gallery-grid reveal" id="galleryGrid">
+        <div class="gallery-item">
+          <img src="assets/images/gallery-1.jpg" alt="Hamnia & Fils Produits" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/655291974_832016083245828_3134005669118934623_n-1200x1200.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-2.jpg" alt="Catalogue Hamnia & Fils" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/647688692_821995877581182_8064180108737625366_n-1200x1200.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-3.jpg" alt="Jus Naturels Pap's" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/481074833_531268673320572_4055247738947780973_n.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-5.jpg" alt="Gamme Pap's Saveurs" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/489028280_1113444904128732_490215412716500379_n-1200x1200.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-6.jpg" alt="Boissons Pap's Mali" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/488826542_1113896014083621_5433852744967687773_n-1200x1200.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-7.jpg" alt="Distribution Pap's" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/487803234_1113454790794410_1497773066051039118_n-1200x1200.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-9.jpg" alt="Arrivage et Produits Hamnia" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/WhatsApp-Image-2026-03-17-at-17.25.52.jpeg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/gallery-11.jpg" alt="Double Seven Energy Drink" loading="lazy" onerror="this.src='https://www.maliya.net/grickurd/2026/03/double_seven_energy_drink-126-1200x800.jpg'" />
+          <div class="gallery-overlay"><span>Agrandir</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist & Elegant Contact + Form + Branded Map Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">CONTACT &amp; LOCALISATION</div>
+        <h2 class="section-title">Nous Rencontrer à Titibougou</h2>
+        <p class="section-subtitle">
+          Contactez notre service commercial ou rendez-vous directement à notre siège social à Bamako.
+        </p>
+      </div>
+
+      <!-- Compact Horizontal Info Strip (Clean & Uncluttered) -->
+      <div class="contact-strip reveal">
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <span class="strip-label">Siège &amp; Entrepôts</span>
+            <strong>TITIBOUGOU - BP 1972 BAMAKO</strong>
+            <small>Derrière l’usine des Nattes</small>
+          </div>
+        </div>
+
+        <div class="strip-divider"></div>
+
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="strip-label">Téléphones Directs</span>
+            <strong><a href="tel:+22320241260">+223 20 24 12 60</a> / <a href="tel:+22376037696">76 03 76 96</a></strong>
+            <small>WhatsApp : <a href="https://api.whatsapp.com/send?phone=22393676851&text=Bonjour%20HAMNIA%20%26%20FILS" target="_blank" rel="noopener">+223 93 67 68 51</a></small>
+          </div>
+        </div>
+
+        <div class="strip-divider"></div>
+
+        <div class="strip-item">
+          <div class="strip-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <span class="strip-label">Horaires d’Ouverture</span>
+            <strong>Lun – Ven : 08h00 – 17h00</strong>
+            <small>Samedi : 08h00 – 14h00 • Dimanche : Fermé</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Balanced 2-Column Showcase: Form on Left, Interactive Satellite/Plan Map on Right -->
+      <div class="location-showcase reveal">
+        <!-- Left: Sleek Modern Contact Form -->
+        <form class="contact-form-modern" id="contactForm">
+          <div class="form-header-modern">
+            <span class="form-badge">DEMANDE RAPIDE &amp; DEVIS</span>
+            <h3>Écrivez à notre équipe</h3>
+            <p>Commandes en gros, tarifs distributeurs ou renseignements.</p>
+          </div>
+
+          <div class="form-row-modern">
+            <div class="input-box">
+              <label for="name">Nom / Société</label>
+              <input type="text" id="name" name="name" placeholder="Ex: Supermarché Bamako" required />
+            </div>
+            <div class="input-box">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" placeholder="Ex: +223 76 03 76 96" required />
+            </div>
+          </div>
+
+          <div class="input-box">
+            <label for="product">Gamme souhaitée</label>
+            <select id="product" name="product">
+              <option value="Catalogue complet / Partenariat">Catalogue complet / Devenir distributeur</option>
+              <option value="Jus naturels Pap's">Jus naturels Pap's</option>
+              <option value="Nutrilac">Céréales Nutrilac</option>
+              <option value="Mulik MilkShake">Mulik MilkShake</option>
+              <option value="Double Seven">Double Seven (77) Energy Drink</option>
+              <option value="Promess Lait">Lait Promess Entier / Écrémé</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label for="message">Message ou quantités</label>
+            <textarea id="message" name="message" rows="3" placeholder="Précisez votre besoin ou vos quantités..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block form-submit-btn">
+            <span>Envoyer la demande</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+
+        <!-- Right: Interactive Scrollable & Zoomable Google Map with Satellite Toggle & GPS-Locked Logo Pin -->
+        <div class="map-card">
+          <div class="map-mode-switcher" id="mapModeSwitcher">
+            <button type="button" class="map-mode-btn active" data-mode="street">Plan</button>
+            <button type="button" class="map-mode-btn" data-mode="hybrid">Satellite</button>
+          </div>
+          <div id="hamniaMap" class="map-frame-container"></div>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=12.672462402380651,-7.910042205647576"
+             target="_blank"
+             rel="noopener"
+             class="map-open-btn">
+            Ouvrir dans Google Maps ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand">
+          <div class="brand-logo-wrap">
+            <img src="assets/images/logo-hamnia.jpg" alt="Logo Hamnia et Fils" class="brand-logo" onerror="this.src='https://www.maliya.net/grickurd/2026/03/logo-hamna.jpg'" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">HAMNIA &amp; FILS</span>
+            <span class="brand-subtitle">SARLU • Depuis 1996</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Société spécialisée dans la distribution et la commercialisation en gros de produits agro-alimentaires et d’épicerie au Mali. Fondée en 1996 par M. Hamadoun Niangado et présidée par M. Youssouf Niangado.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/paps.mali" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/paps.mali/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=22393676851&text=Bonjour%20HAMNIA%20%26%20FILS" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              <path d="M12 2C6.486 2 2 6.486 2 12c0 1.821.487 3.53 1.338 5.002L2 22l5.133-1.309A9.946 9.946 0 0 0 12 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18c-1.578 0-3.095-.463-4.388-1.339l-.314-.213-3.133.799.817-3.059-.229-.326A7.943 7.943 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">Notre Histoire</a></li>
+          <li><a href="#produits">Nos Produits</a></li>
+          <li><a href="#galerie">Galerie Photos</a></li>
+          <li><a href="#contact">Contact &amp; Carte</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Gammes Distribuées</h4>
+        <ul class="footer-links">
+          <li><a href="#produits">Jus naturels Pap's</a></li>
+          <li><a href="#produits">Céréales Nutrilac</a></li>
+          <li><a href="#produits">Mulik MilkShake</a></li>
+          <li><a href="#produits">Double Seven Energy</a></li>
+          <li><a href="#produits">Lait Promess UHT</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Direct</h4>
+        <ul class="footer-contact">
+          <li><strong>Adresse :</strong> TITIBOUGOU - BP 1972 BAMAKO (Derrière l’usine des Nattes)</li>
+          <li><strong>Tél. :</strong> <a href="tel:+22320241260">+223 20 24 12 60</a> / <a href="tel:+22376037696">76 03 76 96</a></li>
+          <li><strong>Horaires :</strong> Lun - Ven (08h-17h) • Sam (08h-14h)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 <strong>HAMNIA &amp; FILS SARLU</strong>. Tous droits réservés.</p>
+        <p>Titibougou — BP 1972 Bamako, République du Mali.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Back to Top Arrow Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Remonter en haut de la page" title="Remonter en haut">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- Floating WhatsApp Quick Action Button -->
+  <a href="https://api.whatsapp.com/send?phone=22393676851&text=Bonjour%20HAMNIA%20%26%20FILS%2C%20je%20souhaite%20avoir%20des%20renseignements."
+     target="_blank"
+     rel="noopener"
+     class="whatsapp-fab"
+     aria-label="Contacter sur WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+      <path d="M12 2C6.486 2 2 6.486 2 12c0 1.821.487 3.53 1.338 5.002L2 22l5.133-1.309A9.946 9.946 0 0 0 12 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18c-1.578 0-3.095-.463-4.388-1.339l-.314-.213-3.133.799.817-3.059-.229-.326A7.943 7.943 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+    </svg>
+    <span class="fab-tooltip">Service Commercial</span>
+  </a>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">&times;</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="Aperçu plein écran" />
+  </div>
+
+  <!-- Local Leaflet JS + Custom JS (Instant loading) -->
+  <script src="assets/js/leaflet.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
