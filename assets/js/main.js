@@ -1,5 +1,5 @@
 /**
- * HAMNIA & FILS SARLU — Interactive UX Script
+ * HAMNIA & FILS — Interactive UX Script
  * - Scroll-spy active navigation & smooth scroll reveal animations
  * - Product category filtering
  * - Photo gallery lightbox

@@ -1,12 +1,13 @@
-# HAMNIA & FILS SARLU — Site Web Statique
+# HAMNIA & FILS — Site Web Statique
 
-Site vitrine statique moderne, responsive et prêt à être hébergé (Netlify, Vercel, GitHub Pages, cPanel/Apache/Nginx) pour la société **HAMNIA et FILS SARLU** (anciennement *EHN - Établissement Hamadoun Niangado*).
+Site vitrine statique moderne, responsive et prêt à être hébergé (Netlify, Vercel, GitHub Pages, cPanel/Apache/Nginx) pour la société **HAMNIA & FILS** (anciennement *EHN - Établissement Hamadoun Niangado*).
 
 ## Informations intégrées
-- **Raison sociale :** HAMNIA & FILS SARLU (Fondée en 1996 par M. Hamadoun Niangado, présidée depuis 2018 par M. Youssouf Niangado)
-- **Activité :** Importation, distribution en gros et commercialisation de produits agro-alimentaires et d'épicerie de première nécessité
+- **Raison sociale :** HAMNIA & FILS (Fondée en 1996 par M. Hamadoun Niangado, présidée depuis 2018 par M. Youssouf Niangado)
+- **Activité :** Importation, distribution en gros et commercialisation de produits agro-alimentaires de première nécessité
 - **Adresse :** TITIBOUGOU - BP 1972 BAMAKO (Derrière l’usine des Nattes), Mali
-- **Téléphones :** `+223 20 24 12 60` / `+223 76 03 76 96` (ainsi que la ligne commerciale/WhatsApp `+223 93 67 68 51`)
+- **Téléphones :** `+223 20 24 12 60` (ainsi que la ligne commerciale/WhatsApp `+223 93 67 68 51`)
+- **Crédits :** Créé par **BHYNEXA TECHNOLOGIES**
 - **Coordonnées GPS (Carte interactive Leaflet + Google Maps) :** `12.672462402380651, -7.910042205647576`
 - **Gammes de produits :**
   1. **Jus naturels Pap's** (plusieurs saveurs)

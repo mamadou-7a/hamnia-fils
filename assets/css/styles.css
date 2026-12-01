@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HAMNIA & FILS SARLU — Ultra-Stylized Modern UX Stylesheet
+   HAMNIA & FILS — Ultra-Stylized Modern UX Stylesheet
    ========================================================================== */
 
 :root {
@@ -1897,6 +1897,11 @@ img {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px;
+}
+
+.footer-credit strong {
+  color: #fbbf24;
+  letter-spacing: 0.03em;
 }
 
 /* ==========================================================================
