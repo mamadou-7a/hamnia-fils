@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pageTitle: 'HAMNIA & FILS — Distribution Agro-Alimentaire au Mali',
       'brand.since': 'Depuis 1996',
       'nav.home': 'Accueil',
-      'nav.history': 'Histoire',
+      'nav.about': 'À propos de nous',
       'nav.products': 'Produits',
       'nav.gallery': 'Galerie',
       'nav.contact': 'Contact',
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'brands.doubleseven': '<span class="chip-dot"></span>Energy Drink <strong>Double Seven</strong>',
       'brands.promess': '<span class="chip-dot"></span>Lait UHT <strong>Promess</strong>',
       'about.expBadge': 'Année de création à Bamako',
-      'about.tag': 'NOTRE HISTOIRE & VISION',
+      'about.tag': 'À PROPOS DE NOUS • HISTOIRE & VISION',
       'about.title': 'D’EHN à HAMNIA & FILS : Trois décennies de confiance',
       'about.p1': 'La société <strong>HAMNIA &amp; FILS</strong> est spécialisée dans la distribution et la commercialisation de produits agro-alimentaires au Mali.',
       'about.p2': 'Créée en <strong>1996</strong> par le père fondateur <strong>M. Hamadoun NIANGADO</strong> sous l’appellation <em>EHN (Établissement HAMADOUN NIANGADO)</em>, elle évolue en <strong>2018</strong> sous le nom de <strong>HAMNIA &amp; FILS</strong>, présidée par le fils du Feu Hamadoun NIANGADO, <strong>M. Youssouf NIANGADO</strong>. Notre mission : mettre à la disposition des consommateurs des produits de première nécessité irréprochables.',
@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'map.openGmaps': 'Ouvrir dans Google Maps ↗',
       'footer.desc': 'Société spécialisée dans la distribution et la commercialisation en gros de produits agro-alimentaires au Mali. Fondée en 1996 par M. Hamadoun Niangado et présidée par M. Youssouf Niangado.',
       'footer.navTitle': 'Navigation',
-      'footer.history': 'Notre Histoire',
+      'footer.about': 'À propos de nous',
       'footer.products': 'Nos Produits',
       'footer.gallery': 'Galerie Photos',
       'footer.contact': 'Contact & Carte',
@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pageTitle: 'HAMNIA & FILS — Agri-Food Distribution in Mali',
       'brand.since': 'Since 1996',
       'nav.home': 'Home',
-      'nav.history': 'History',
+      'nav.about': 'About Us',
       'nav.products': 'Products',
       'nav.gallery': 'Gallery',
       'nav.contact': 'Contact',
@@ -150,7 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'brands.doubleseven': '<span class="chip-dot"></span>Energy Drink <strong>Double Seven</strong>',
       'brands.promess': '<span class="chip-dot"></span>UHT Milk <strong>Promess</strong>',
       'about.expBadge': 'Year founded in Bamako',
-      'about.tag': 'OUR HISTORY & VISION',
+      'about.tag': 'ABOUT US • HISTORY & VISION',
       'about.title': 'From EHN to HAMNIA & FILS: Three decades of trust',
       'about.p1': '<strong>HAMNIA &amp; FILS</strong> is a leading company specializing in the distribution and marketing of agri-food products across Mali.',
       'about.p2': 'Founded in <strong>1996</strong> by <strong>Mr. Hamadoun NIANGADO</strong> under the name <em>EHN (Établissement HAMADOUN NIANGADO)</em>, the company evolved in <strong>2018</strong> into <strong>HAMNIA &amp; FILS</strong>, chaired by his son <strong>Mr. Youssouf NIANGADO</strong>. Our mission is clear: providing consumers with high-quality essential everyday products.',
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'map.openGmaps': 'Open in Google Maps ↗',
       'footer.desc': 'Company specialized in wholesale distribution and marketing of agri-food products in Mali. Founded in 1996 by Mr. Hamadoun Niangado and chaired by Mr. Youssouf Niangado.',
       'footer.navTitle': 'Navigation',
-      'footer.history': 'Our History',
+      'footer.about': 'About Us',
       'footer.products': 'Our Products',
       'footer.gallery': 'Photo Gallery',
       'footer.contact': 'Contact & Map',
@@ -237,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pageTitle: 'HAMNIA & FILS — Distribución Agroalimentaria en Malí',
       'brand.since': 'Desde 1996',
       'nav.home': 'Inicio',
-      'nav.history': 'Historia',
+      'nav.about': 'Sobre nosotros',
       'nav.products': 'Productos',
       'nav.gallery': 'Galería',
       'nav.contact': 'Contacto',
@@ -259,7 +259,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'brands.doubleseven': '<span class="chip-dot"></span>Bebida Energética <strong>Double Seven</strong>',
       'brands.promess': '<span class="chip-dot"></span>Leche UHT <strong>Promess</strong>',
       'about.expBadge': 'Año de fundación en Bamako',
-      'about.tag': 'NUESTRA HISTORIA Y VISIÓN',
+      'about.tag': 'SOBRE NOSOTROS • HISTORIA Y VISIÓN',
       'about.title': 'De EHN a HAMNIA & FILS: Tres décadas de confianza',
       'about.p1': 'La empresa <strong>HAMNIA &amp; FILS</strong> está especializada en la distribución y comercialización de productos agroalimentarios en Malí.',
       'about.p2': 'Fundada en <strong>1996</strong> por <strong>Sr. Hamadoun NIANGADO</strong> bajo el nombre <em>EHN (Établissement HAMADOUN NIANGADO)</em>, evolucionó en <strong>2018</strong> a <strong>HAMNIA &amp; FILS</strong>, presidida por su hijo <strong>Sr. Youssouf NIANGADO</strong>. Nuestra misión es ofrecer a los consumidores productos de primera necesidad de calidad impecable.',
@@ -322,7 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'map.openGmaps': 'Abrir en Google Maps ↗',
       'footer.desc': 'Empresa especializada en la distribución y comercialización al por mayor de productos agroalimentarios en Malí. Fundada en 1996 por Sr. Hamadoun Niangado y presidida por Sr. Youssouf Niangado.',
       'footer.navTitle': 'Navegación',
-      'footer.history': 'Nuestra Historia',
+      'footer.about': 'Sobre nosotros',
       'footer.products': 'Nuestros Productos',
       'footer.gallery': 'Galería de Fotos',
       'footer.contact': 'Contacto y Mapa',
@@ -742,20 +742,27 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    const scrollPos = window.scrollY + 140;
+    const scrollPos = window.scrollY + 160;
+    let activeId = sections.length ? sections[0].getAttribute('id') : '';
+
     sections.forEach((sec) => {
-      const top = sec.offsetTop;
-      const height = sec.offsetHeight;
-      const id = sec.getAttribute('id');
-      if (scrollPos >= top && scrollPos < top + height) {
-        navItems.forEach((item) => {
-          item.classList.toggle('active', item.getAttribute('href') === `#${id}`);
-        });
+      if (scrollPos >= sec.offsetTop) {
+        activeId = sec.getAttribute('id');
       }
+    });
+
+    // If user reached the bottom of the page, highlight the last section (Contact)
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+      activeId = sections[sections.length - 1].getAttribute('id');
+    }
+
+    navItems.forEach((item) => {
+      item.classList.toggle('active', item.getAttribute('href') === `#${activeId}`);
     });
   };
 
   window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 
   if (backToTop) {
     backToTop.addEventListener('click', () => {
