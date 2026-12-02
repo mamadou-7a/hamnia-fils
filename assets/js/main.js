@@ -721,11 +721,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================================================
-  // 3. Sticky Navbar, Back-to-Top Arrow & Active Section Scroll-Spy
+  // 3. Sticky Navbar & Back-to-Top Arrow
   // =========================================================================
   const navbar = document.getElementById('navbar');
   const backToTop = document.getElementById('backToTop');
-  const sections = document.querySelectorAll('section[id]');
 
   const onScroll = () => {
     if (window.scrollY > 20) {
@@ -741,24 +740,6 @@ document.addEventListener('DOMContentLoaded', () => {
         backToTop.classList.remove('visible');
       }
     }
-
-    const scrollPos = window.scrollY + 160;
-    let activeId = sections.length ? sections[0].getAttribute('id') : '';
-
-    sections.forEach((sec) => {
-      if (scrollPos >= sec.offsetTop) {
-        activeId = sec.getAttribute('id');
-      }
-    });
-
-    // If user reached the bottom of the page, highlight the last section (Contact)
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
-      activeId = sections[sections.length - 1].getAttribute('id');
-    }
-
-    navItems.forEach((item) => {
-      item.classList.toggle('active', item.getAttribute('href') === `#${activeId}`);
-    });
   };
 
   window.addEventListener('scroll', onScroll, { passive: true });
