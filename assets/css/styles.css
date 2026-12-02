@@ -699,6 +699,289 @@ img {
 }
 
 /* ==========================================================================
+   Dedicated About Page (a-propos.html) & CEO Spotlight + Home Teaser
+   ========================================================================== */
+.page-hero {
+  position: relative;
+  background: radial-gradient(circle at 20% 25%, #09355e 0%, #041628 68%, #020c17 100%);
+  color: #fff;
+  padding: 78px 0 84px;
+  overflow: hidden;
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.68);
+  margin-bottom: 18px;
+}
+
+.breadcrumb a:hover {
+  color: #fbbf24;
+}
+
+.page-hero h1 {
+  color: #ffffff;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 18px;
+}
+
+.page-hero-lead {
+  font-size: 1.08rem;
+  color: rgba(255, 255, 255, 0.84);
+  line-height: 1.72;
+  max-width: 660px;
+}
+
+/* CEO Leadership Card */
+.ceo-section {
+  background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg-white) 100%);
+  padding-bottom: 48px;
+}
+
+.ceo-card {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+  align-items: center;
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.ceo-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--primary) 0%, #38bdf8 50%, var(--accent) 100%);
+}
+
+.ceo-photo-col {
+  min-width: 0;
+}
+
+.ceo-photo-frame {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 22px 48px rgba(4, 19, 34, 0.18);
+  border: 3px solid rgba(0, 110, 182, 0.16);
+  background: #041322;
+}
+
+.ceo-photo-frame img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.ceo-nameplate {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  background: rgba(4, 19, 34, 0.86);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 13px 18px;
+  color: #ffffff;
+}
+
+.ceo-nameplate strong {
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.ceo-nameplate span {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fbbf24;
+  margin-top: 2px;
+}
+
+.ceo-content-col {
+  min-width: 0;
+}
+
+.ceo-quote {
+  position: relative;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background: var(--primary-light);
+  border-left: 4px solid var(--primary);
+  border-radius: 0 14px 14px 0;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+}
+
+.ceo-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.ceo-metric {
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.ceo-metric strong {
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 2px;
+}
+
+.ceo-metric span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  display: block;
+  line-height: 1.3;
+}
+
+/* About Page Bottom CTA Banner */
+.about-cta-banner {
+  margin-top: 64px;
+  background: linear-gradient(135deg, #041628 0%, #005086 60%, #006eb6 100%);
+  border-radius: var(--radius-lg);
+  padding: 38px 42px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  box-shadow: var(--shadow-lg);
+}
+
+.about-cta-banner h3 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.about-cta-banner p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.96rem;
+}
+
+.about-cta-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Compact Home Page About Teaser Card */
+.about-teaser-section {
+  padding: 72px 0;
+}
+
+.about-teaser-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 44px;
+  align-items: center;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 32px 38px;
+  box-shadow: var(--shadow-md);
+}
+
+.teaser-ceo-wrap {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.teaser-ceo-wrap img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.teaser-ceo-badge {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(4, 19, 34, 0.86);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 9px 12px;
+}
+
+.teaser-ceo-badge strong {
+  display: block;
+  font-size: 0.88rem;
+  color: #ffffff;
+}
+
+.teaser-ceo-badge span {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fbbf24;
+}
+
+.teaser-content {
+  min-width: 0;
+}
+
+.teaser-content .btn {
+  margin-top: 10px;
+}
+
+[data-theme="dark"] .ceo-card,
+[data-theme="dark"] .about-teaser-card {
+  background: #0c1b2e;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .ceo-quote {
+  background: rgba(0, 110, 182, 0.18);
+  color: #f8fafc;
+}
+
+/* ==========================================================================
    About & Pillars Section
    ========================================================================== */
 .about-grid {
@@ -2110,6 +2393,8 @@ img {
 @media (max-width: 1024px) {
   .hero-grid,
   .about-grid,
+  .ceo-card,
+  .about-teaser-card,
   .spotlight-stage,
   .location-showcase {
     grid-template-columns: 1fr;
@@ -2473,6 +2758,24 @@ img {
   .gallery-wide {
     grid-column: span 1;
     grid-row: span 1;
+  }
+
+  .about-cta-banner {
+    padding: 26px 20px;
+  }
+
+  .ceo-card,
+  .about-teaser-card {
+    padding: 22px 18px;
+    gap: 24px;
+  }
+
+  .ceo-photo-frame img {
+    height: 340px;
+  }
+
+  .ceo-metrics {
+    grid-template-columns: 1fr;
   }
 
   .footer-bottom {

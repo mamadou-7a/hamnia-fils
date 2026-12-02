@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const i18n = {
     fr: {
       pageTitle: 'HAMNIA & FILS — Distribution Agro-Alimentaire au Mali',
+      aboutPageTitle: 'À propos de nous — HAMNIA & FILS',
       'brand.since': 'Depuis 1996',
       'nav.home': 'Accueil',
       'nav.about': 'À propos de nous',
@@ -49,6 +50,24 @@ document.addEventListener('DOMContentLoaded', () => {
       'about.t1Title': 'Fondation de l\'EHN',
       'about.t1Desc': 'Création de l’Établissement Hamadoun Niangado et lancement du réseau de distribution alimentaire à Bamako.',
       'about.t2Desc': 'Présidence de Youssouf Niangado, expansion des partenariats internationaux et modernisation logistique à Titibougou.',
+      'about.teaserDesc': 'Fondée en <strong>1996</strong> par M. Hamadoun NIANGADO (EHN) et présidée depuis 2018 par <strong>M. Youssouf NIANGADO</strong>, HAMNIA &amp; FILS distribue des produits agro-alimentaires de première nécessité certifiés à travers tout le Mali.',
+      'about.teaserBtn': 'Découvrir notre histoire & la direction',
+      'aboutPage.heroBadge': 'HAMNIA & FILS • Depuis 1996 au Mali',
+      'aboutPage.heroTitle': 'Une vision familiale devenue <span class="text-gradient">référence nationale</span>.',
+      'aboutPage.heroLead': 'Découvrez notre héritage, la direction générale portée par M. Youssouf NIANGADO et nos engagements quotidiens au service des familles et distributeurs maliens.',
+      'aboutPage.ctaTitle': 'Prêt à collaborer avec HAMNIA & FILS ?',
+      'aboutPage.ctaSub': 'Explorez nos 5 gammes phares ou prenez contact avec notre équipe commerciale à Titibougou.',
+      'aboutPage.ctaContact': 'Nous contacter',
+      'ceo.tag': 'DIRECTION GÉNÉRALE',
+      'ceo.role': 'Président-Directeur Général (PDG)',
+      'ceo.roleShort': 'PDG • HAMNIA & FILS',
+      'ceo.heading': 'Le Mot du PDG',
+      'ceo.quote': '« Poursuivre l’œuvre bâtie par notre père fondateur en 1996, c’est garantir chaque jour aux familles maliennes et à nos partenaires distributeurs des produits agro-alimentaires sûrs, accessibles et d’une qualité irréprochable. »',
+      'ceo.bio1': 'Président-Directeur Général de <strong>HAMNIA &amp; FILS</strong> depuis 2018, <strong>M. Youssouf NIANGADO</strong> perpétue avec détermination l’héritage entrepreneurial initié par le Feu <strong>M. Hamadoun NIANGADO</strong> (fondateur de l’EHN en 1996).',
+      'ceo.bio2': 'Sous son impulsion, l’entreprise a renforcé ses partenariats stratégiques avec des producteurs internationaux de premier plan, modernisé sa plateforme logistique de Titibougou à Bamako et consolidé la présence nationale de ses marques phares.',
+      'ceo.m1': 'Fondation familiale (EHN)',
+      'ceo.m2': 'Nouvelle ère HAMNIA & FILS',
+      'ceo.m3': 'Plateforme de Titibougou',
       'pillars.p1Title': 'Traçabilité & Qualité',
       'pillars.p1Desc': 'Sélection rigoureuse et contrôle continu de nos importations alimentaires.',
       'pillars.p2Title': 'Sourcing International',
@@ -126,6 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     en: {
       pageTitle: 'HAMNIA & FILS — Agri-Food Distribution in Mali',
+      aboutPageTitle: 'About Us — HAMNIA & FILS',
       'brand.since': 'Since 1996',
       'nav.home': 'Home',
       'nav.about': 'About Us',
@@ -158,6 +178,24 @@ document.addEventListener('DOMContentLoaded', () => {
       'about.t1Title': 'Founding of EHN',
       'about.t1Desc': 'Creation of Établissement Hamadoun Niangado and launch of our food distribution network in Bamako.',
       'about.t2Desc': 'Chaired by Youssouf Niangado, expanding international partnerships and modernizing logistics in Titibougou.',
+      'about.teaserDesc': 'Founded in <strong>1996</strong> by Mr. Hamadoun NIANGADO (EHN) and chaired since 2018 by <strong>Mr. Youssouf NIANGADO</strong>, HAMNIA &amp; FILS distributes certified essential agri-food products across Mali.',
+      'about.teaserBtn': 'Discover our history & leadership',
+      'aboutPage.heroBadge': 'HAMNIA & FILS • Since 1996 in Mali',
+      'aboutPage.heroTitle': 'A family vision turned into a <span class="text-gradient">national benchmark</span>.',
+      'aboutPage.heroLead': 'Discover our heritage, the executive leadership of Mr. Youssouf NIANGADO, and our daily commitments serving Malian families and wholesale partners.',
+      'aboutPage.ctaTitle': 'Ready to partner with HAMNIA & FILS?',
+      'aboutPage.ctaSub': 'Explore our 5 flagship ranges or get in touch with our sales team in Titibougou.',
+      'aboutPage.ctaContact': 'Contact us',
+      'ceo.tag': 'EXECUTIVE LEADERSHIP',
+      'ceo.role': 'Chief Executive Officer (CEO)',
+      'ceo.roleShort': 'CEO • HAMNIA & FILS',
+      'ceo.heading': 'Message from the CEO',
+      'ceo.quote': '“Continuing the legacy built by our founding father in 1996 means guaranteeing Malian families and our distribution partners safe, accessible agri-food products of uncompromising quality every single day.”',
+      'ceo.bio1': 'Chief Executive Officer of <strong>HAMNIA &amp; FILS</strong> since 2018, <strong>Mr. Youssouf NIANGADO</strong> proudly carries forward the entrepreneurial heritage initiated by the late <strong>Mr. Hamadoun NIANGADO</strong> (founder of EHN in 1996).',
+      'ceo.bio2': 'Under his leadership, the company has strengthened strategic alliances with leading international manufacturers, modernized its Titibougou logistics hub in Bamako, and expanded the nationwide presence of its flagship brands.',
+      'ceo.m1': 'Family foundation (EHN)',
+      'ceo.m2': 'New HAMNIA & FILS era',
+      'ceo.m3': 'Titibougou logistics hub',
       'pillars.p1Title': 'Traceability & Quality',
       'pillars.p1Desc': 'Strict selection and continuous quality control across all imported food lines.',
       'pillars.p2Title': 'International Sourcing',
@@ -235,6 +273,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     es: {
       pageTitle: 'HAMNIA & FILS — Distribución Agroalimentaria en Malí',
+      aboutPageTitle: 'Sobre nosotros — HAMNIA & FILS',
       'brand.since': 'Desde 1996',
       'nav.home': 'Inicio',
       'nav.about': 'Sobre nosotros',
@@ -267,6 +306,24 @@ document.addEventListener('DOMContentLoaded', () => {
       'about.t1Title': 'Fundación de EHN',
       'about.t1Desc': 'Creación del Établissement Hamadoun Niangado y lanzamiento de la red de distribución alimentaria en Bamako.',
       'about.t2Desc': 'Presidencia de Youssouf Niangado, expansión de alianzas internacionales y modernización logística en Titibougou.',
+      'about.teaserDesc': 'Fundada en <strong>1996</strong> por el Sr. Hamadoun NIANGADO (EHN) y presidida desde 2018 por el <strong>Sr. Youssouf NIANGADO</strong>, HAMNIA &amp; FILS distribuye productos agroalimentarios esenciales certificados en todo Malí.',
+      'about.teaserBtn': 'Descubrir nuestra historia y dirección',
+      'aboutPage.heroBadge': 'HAMNIA & FILS • Desde 1996 en Malí',
+      'aboutPage.heroTitle': 'Una visión familiar convertida en <span class="text-gradient">referente nacional</span>.',
+      'aboutPage.heroLead': 'Descubra nuestro legado, la dirección general liderada por el Sr. Youssouf NIANGADO y nuestro compromiso diario con las familias y distribuidores de Malí.',
+      'aboutPage.ctaTitle': '¿Listo para colaborar con HAMNIA & FILS?',
+      'aboutPage.ctaSub': 'Explore nuestras 5 gamas estrella o póngase en contacto con nuestro equipo comercial en Titibougou.',
+      'aboutPage.ctaContact': 'Contáctenos',
+      'ceo.tag': 'DIRECCIÓN GENERAL',
+      'ceo.role': 'Presidente y Director General (CEO)',
+      'ceo.roleShort': 'CEO • HAMNIA & FILS',
+      'ceo.heading': 'Mensaje del Director General',
+      'ceo.quote': '« Continuar la obra construida por nuestro padre fundador en 1996 significa garantizar cada día a las familias malienses y a nuestros distribuidores productos agroalimentarios seguros, accesibles y de calidad impecable. »',
+      'ceo.bio1': 'Presidente y Director General de <strong>HAMNIA &amp; FILS</strong> desde 2018, el <strong>Sr. Youssouf NIANGADO</strong> perpetúa con determinación el legado empresarial iniciado por el difunto <strong>Sr. Hamadoun NIANGADO</strong> (fundador de EHN en 1996).',
+      'ceo.bio2': 'Bajo su dirección, la empresa ha fortalecido sus alianzas estratégicas con productores internacionales líderes, ha modernizado su plataforma logística en Titibougou (Bamako) y ha consolidado sus marcas en todo el país.',
+      'ceo.m1': 'Fundación familiar (EHN)',
+      'ceo.m2': 'Nueva era HAMNIA & FILS',
+      'ceo.m3': 'Plataforma de Titibougou',
       'pillars.p1Title': 'Trazabilidad y Calidad',
       'pillars.p1Desc': 'Selección rigurosa y control continuo de todas nuestras importaciones alimentarias.',
       'pillars.p2Title': 'Abastecimiento Global',
@@ -606,7 +663,8 @@ document.addEventListener('DOMContentLoaded', () => {
     currentLang = i18n[lang] ? lang : 'fr';
 
     document.documentElement.setAttribute('lang', currentLang);
-    document.title = dict.pageTitle;
+    const isAboutPage = document.body.getAttribute('data-page') === 'about';
+    document.title = isAboutPage && dict.aboutPageTitle ? dict.aboutPageTitle : dict.pageTitle;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
