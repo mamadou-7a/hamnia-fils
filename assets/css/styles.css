@@ -1011,6 +1011,11 @@ img {
   background: radial-gradient(circle at 50% 45%, #f0f9ff 0%, #7dd3fc 75%, #0284c7 100%);
 }
 
+.spotlight-stage[data-theme="doubleseven"] .spotlight-visual,
+.spotlight-stage[data-theme="promess"] .spotlight-visual {
+  background: #ffffff;
+}
+
 .spotlight-watermark {
   position: absolute;
   font-family: 'Plus Jakarta Sans', sans-serif;
@@ -1033,8 +1038,15 @@ img {
 }
 
 .spotlight-stage[data-theme="nutrilac"] .spotlight-visual img,
-.spotlight-stage[data-theme="mulik"] .spotlight-visual img {
+.spotlight-stage[data-theme="mulik"] .spotlight-visual img,
+.spotlight-stage[data-theme="doubleseven"] .spotlight-visual img,
+.spotlight-stage[data-theme="promess"] .spotlight-visual img {
   object-fit: contain;
+  padding: 20px;
+}
+
+.spotlight-stage[data-theme="nutrilac"] .spotlight-visual img,
+.spotlight-stage[data-theme="mulik"] .spotlight-visual img {
   padding: 28px;
   filter: drop-shadow(0 22px 35px rgba(4, 19, 34, 0.32));
 }
@@ -2364,8 +2376,7 @@ img {
     background: #ffffff;
   }
 
-  .spotlight-stage[data-theme="paps"] .spotlight-visual img,
-  .spotlight-stage[data-theme="doubleseven"] .spotlight-visual img {
+  .spotlight-stage[data-theme="paps"] .spotlight-visual img {
     object-fit: cover;
     background: transparent;
   }
